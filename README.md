@@ -1,3 +1,4 @@
+
 # SED-312 Advanced Web Engineering — Lab 09
 
 ## Project
@@ -104,3 +105,5 @@ Replace the remote URL with your own GitHub repository URL.
 
 ## Scope note
 The supplied lab tasks explicitly assess CRUD, email search, indexes, query-plan comparison, and feedback messages. Although the title mentions OAuth 2.0 and JWT, the provided task instructions do not define an authentication provider, login flow, or token requirements; this project does not claim to implement OAuth 2.0/JWT authentication.
+=======
+# lab-9-WEB
